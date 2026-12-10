@@ -1,0 +1,6 @@
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+# optional: conquer (convolution-smoothed QR) for the certify-any-solver experiment
+# and the scale check; install with
+#   pip install git+https://github.com/WenxinZhou/conquer
